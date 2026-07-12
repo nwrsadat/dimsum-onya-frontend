@@ -112,14 +112,14 @@ export function CheckoutForm({
           type="button"
           onClick={onCancel}
           disabled={isSubmitting}
-          className="rounded-md border border-rose-200 px-3 py-2 text-sm font-semibold text-[#C5164E]"
+          className="rounded-md border border-rose-200 px-3 py-2 text-sm font-semibold text-[#C5164E] hover:border-[#C5164E] hover:bg-rose-50"
         >
           Kembali
         </button>
         <button
           type="submit"
           disabled={isSubmitting}
-          className="rounded-md bg-[#C5164E] px-3 py-2 text-sm font-semibold text-white disabled:cursor-wait disabled:bg-rose-300"
+          className="rounded-md bg-[#C5164E] px-3 py-2 text-sm font-semibold text-white hover:bg-[#A91140] disabled:cursor-wait disabled:bg-rose-300"
         >
           {isSubmitting ? "Menyimpan..." : "Buat pesanan"}
         </button>

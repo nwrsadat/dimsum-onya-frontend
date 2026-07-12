@@ -32,7 +32,7 @@ export function ProductCard({
       <button
         type="button"
         onClick={() => onAddToCart(product)}
-        className="mt-3 w-full rounded-md bg-[#C5164E] px-3 py-2 text-sm font-semibold text-white"
+        className="mt-3 w-full rounded-md bg-[#C5164E] px-3 py-2 text-sm font-semibold text-white hover:bg-[#A91140]"
       >
         Tambah
       </button>

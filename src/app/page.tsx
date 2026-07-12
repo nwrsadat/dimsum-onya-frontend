@@ -107,7 +107,7 @@ export default function Page() {
             <p className="text-sm font-medium text-[#C5164E]">Order dimsum</p>
             <h1 className="text-2xl font-bold">Dimsum Onya</h1>
             <Link
-              className="mt-3 inline-flex rounded-md border border-rose-200 px-3 py-2 text-sm font-semibold text-[#C5164E] hover:bg-rose-50"
+              className="mt-3 inline-flex cursor-pointer rounded-md border border-rose-200 px-3 py-2 text-sm font-semibold text-[#C5164E] hover:border-[#C5164E] hover:bg-rose-50"
               href="/track"
             >
               Cek status pesanan

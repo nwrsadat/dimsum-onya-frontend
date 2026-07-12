@@ -57,7 +57,7 @@ export function CartPanel({
           <button
             type="button"
             onClick={onStartNewOrder}
-            className="mt-4 w-full rounded-md border border-rose-200 px-3 py-2 text-sm font-semibold text-[#C5164E]"
+            className="mt-4 w-full rounded-md border border-rose-200 px-3 py-2 text-sm font-semibold text-[#C5164E] hover:border-[#C5164E] hover:bg-rose-50"
           >
             Pesan lagi
           </button>
@@ -84,7 +84,7 @@ export function CartPanel({
                 <button
                   type="button"
                   onClick={() => onDecreaseQuantity(item.id)}
-                  className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 text-[#C5164E]"
+                  className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 text-[#C5164E] hover:border-[#C5164E] hover:bg-rose-50"
                   aria-label={`Kurangi jumlah ${item.name}`}
                 >
                   -
@@ -97,7 +97,7 @@ export function CartPanel({
                 <button
                   type="button"
                   onClick={() => onIncreaseQuantity(item.id)}
-                  className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 text-[#C5164E]"
+                  className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 text-[#C5164E] hover:border-[#C5164E] hover:bg-rose-50"
                   aria-label={`Tambah jumlah ${item.name}`}
                 >
                   +
@@ -128,7 +128,7 @@ export function CartPanel({
               type="button"
               onClick={() => setShowCheckoutForm(true)}
               disabled={cart.length === 0}
-              className="mt-4 w-full rounded-md bg-[#C5164E] px-3 py-2 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:bg-zinc-300"
+              className="mt-4 w-full rounded-md bg-[#C5164E] px-3 py-2 text-sm font-semibold text-white hover:bg-[#A91140] disabled:cursor-not-allowed disabled:bg-zinc-300"
             >
               Checkout
             </button>

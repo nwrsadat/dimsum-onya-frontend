@@ -195,7 +195,7 @@ export function CustomerOrderPanel() {
           />
         </div>
         <button
-          className="rounded-md bg-[#C5164E] px-4 py-2 text-sm font-semibold text-white disabled:cursor-wait disabled:bg-rose-300"
+          className="rounded-md bg-[#C5164E] px-4 py-2 text-sm font-semibold text-white hover:bg-[#A91140] disabled:cursor-wait disabled:bg-rose-300"
           type="submit"
           disabled={isLoading}
         >
@@ -298,7 +298,7 @@ export function CustomerOrderPanel() {
                     </div>
                     <div className="flex items-center gap-2">
                       <button
-                        className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 bg-white text-[#C5164E]"
+                        className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 bg-white text-[#C5164E] hover:border-[#C5164E] hover:bg-rose-100"
                         type="button"
                         onClick={() =>
                           changeQuantity(
@@ -313,7 +313,7 @@ export function CustomerOrderPanel() {
                         {quantities[product.id] ?? 0}
                       </span>
                       <button
-                        className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 bg-white text-[#C5164E]"
+                        className="grid h-7 w-7 place-items-center rounded-md border border-rose-200 bg-white text-[#C5164E] hover:border-[#C5164E] hover:bg-rose-100"
                         type="button"
                         onClick={() =>
                           changeQuantity(
@@ -337,7 +337,7 @@ export function CustomerOrderPanel() {
               </div>
 
               <button
-                className="w-full rounded-md bg-[#C5164E] px-4 py-2 text-sm font-semibold text-white disabled:cursor-wait disabled:bg-rose-300"
+                className="w-full rounded-md bg-[#C5164E] px-4 py-2 text-sm font-semibold text-white hover:bg-[#A91140] disabled:cursor-wait disabled:bg-rose-300"
                 type="submit"
                 disabled={isSaving}
               >

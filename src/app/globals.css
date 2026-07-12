@@ -24,3 +24,25 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:not(:disabled) {
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    filter 150ms ease,
+    transform 150ms ease;
+}
+
+button:not(:disabled):active {
+  filter: brightness(0.9);
+  transform: scale(0.98);
+}
+
+button:disabled {
+  cursor: not-allowed;
+}

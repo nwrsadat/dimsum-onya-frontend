@@ -45,12 +45,16 @@ const filterStyles: Record<OrderStatus | "ALL", string> = {
 };
 
 const activeFilterStyles: Record<OrderStatus | "ALL", string> = {
-  ALL: "border-[#C5164E] bg-[#C5164E] text-white",
-  PENDING: "border-amber-600 bg-amber-600 text-white",
-  CONFIRMED: "border-sky-600 bg-sky-600 text-white",
-  PROCESSING: "border-violet-600 bg-violet-600 text-white",
-  COMPLETED: "border-emerald-600 bg-emerald-600 text-white",
-  CANCELLED: "border-[#C5164E] bg-[#C5164E] text-white",
+  ALL: "border-[#C5164E] bg-rose-50 text-[#C5164E] ring-1 ring-[#C5164E]",
+  PENDING:
+    "border-amber-500 bg-amber-100 text-amber-800 ring-1 ring-amber-300",
+  CONFIRMED: "border-sky-500 bg-sky-100 text-sky-800 ring-1 ring-sky-300",
+  PROCESSING:
+    "border-violet-500 bg-violet-100 text-violet-800 ring-1 ring-violet-300",
+  COMPLETED:
+    "border-emerald-500 bg-emerald-100 text-emerald-800 ring-1 ring-emerald-300",
+  CANCELLED:
+    "border-[#C5164E] bg-rose-100 text-[#C5164E] ring-1 ring-rose-300",
 };
 
 const ordersPerPage = 10;

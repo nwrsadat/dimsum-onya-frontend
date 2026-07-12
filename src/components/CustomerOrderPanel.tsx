@@ -230,6 +230,26 @@ export function CustomerOrderPanel() {
           {!canEdit ? (
             <div className="rounded-md bg-zinc-50 p-3 text-sm text-zinc-600">
               <p>{cannotEditMessage}</p>
+              <div className="mt-3 space-y-2">
+                {order.items.map((item) => (
+                  <div
+                    key={item.productId}
+                    className="flex items-start justify-between gap-3 rounded-md bg-white px-3 py-2"
+                  >
+                    <div>
+                      <p className="font-semibold text-zinc-900">
+                        {item.productName}
+                      </p>
+                      <p className="text-xs text-zinc-500">
+                        {item.quantity} x {formatRupiah(item.price)}
+                      </p>
+                    </div>
+                    <strong className="text-xs text-zinc-900">
+                      {formatRupiah(item.subtotal)}
+                    </strong>
+                  </div>
+                ))}
+              </div>
               <p className="mt-1">Total: {formatRupiah(order.total)}</p>
               {order.cancellationReason ? (
                 <p className="mt-1 text-[#C5164E]">
